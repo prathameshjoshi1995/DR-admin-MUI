@@ -1,0 +1,130 @@
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+
+/* Global styles for the medical dashboard */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8faff;
+  color: #333333;
+}
+
+/* Custom scrollbar styles */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Hide scrollbar for Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #c1c1c1 #f1f1f1;
+}
+
+/* Focus styles */
+.MuiButton-root:focus-visible,
+.MuiTextField-root:focus-within,
+.MuiSelect-root:focus-within {
+  outline: 2px solid #6984ec;
+  outline-offset: 2px;
+}
+
+/* Custom utility classes */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Force Material React Table components to stay below mobile sidebar */
+.MuiTable-root,
+.MuiTableContainer-root,
+.MuiPaper-root[class*="MuiTable"],
+.mrt-table-container,
+.mrt-table-paper,
+.mrt-top-toolbar,
+.mrt-bottom-toolbar,
+.MuiTableHead-root,
+.MuiTableBody-root,
+.MuiTableCell-root {
+  z-index: 1 !important;
+  position: relative !important;
+}
+
+/* Ensure sticky headers don't interfere with mobile sidebar */
+.MuiTableHead-root th[class*="sticky"],
+.MuiTableCell-stickyHeader {
+  z-index: 2 !important;
+}
+
+/* Override any Material React Table specific z-index */
+[class*="mrt-"] {
+  z-index: 1 !important;
+}
+
+.text-darker-than-secondary {
+  color: #484646; /* Customize this value as needed */
+}
+
+.text-theme-color{
+  color:#6984EC
+}
+
+/* Custom hover states for buttons */
+.hover\:bg-slate-50:hover {
+  background-color: #f8fafc;
+}
+
+.hover\:bg-blue-50:hover {
+  background-color: #eff6ff;
+}
+
+.hover\:text-blue-700:hover {
+  color: #1d4ed8;
+}
+
+/* Custom transition classes */
+.transition-all {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Custom shadow for soft shadows */
+.shadow-sm {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+/* Custom border radius */
+.rounded-xl {
+  border-radius: 0.75rem;
+}
+
+.rounded-lg {
+  border-radius: 0.5rem;
+}
+
+.rounded-pill {
+  border-radius: 50rem;
+}
